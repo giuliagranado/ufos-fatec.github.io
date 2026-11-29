@@ -1,6 +1,6 @@
 # UFOS — União Fatecana em Open Source
 
-Liga estudantil de software livre e open source da Fatec Rubens Lara, em Santos/SP, com estudantes de Análise e Desenvolvimento de Sistemas, Sistemas para Internet e Ciência de Dados.
+Liga Acadêmica de software livre e open source da Fatec Rubens Lara, em Santos/SP, com estudantes de Análise e Desenvolvimento de Sistemas, Sistemas para Internet e Ciência de Dados.
 
 Este repositório é o site da liga, publicado pelo GitHub Pages.
 

@@ -1,5 +1,7 @@
 title: UFOS — União Fatecana em Open Source
-description: Liga acadêmica de software livre e open source da Fatec Rubens Lara.lang: pt-BR
+description: "Liga acadêmica de software livre e open source da Fatec Rubens Lara."
+email: ufos.fatec@proton.me
+lang: pt-BR
 theme: minima
 
 # Cada arquivo em _membros/ é um membro; a página /membros/ lista todos.
